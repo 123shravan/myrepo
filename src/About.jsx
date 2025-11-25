@@ -3,7 +3,7 @@ function About ()
 {
     return (
         <div>
-            first About
+            first About hey there 
         </div>
     )
 }
